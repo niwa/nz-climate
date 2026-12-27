@@ -34,6 +34,7 @@ h1, h2, h3, h4 { font-size: 1.2rem !important; line-height: 1.2 !important; }
 
 header[data-testid="stHeader"] {
     background: transparent !important;
+}
 [data-baseweb="select"] *,
 [data-baseweb="popover"] *,
 [role="listbox"] *,
